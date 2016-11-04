@@ -13,4 +13,4 @@
  - always true/false; 
  - fixed value params 
  - Etc
-* Use integral types do calculate time
+* Use integral types to calculate time
