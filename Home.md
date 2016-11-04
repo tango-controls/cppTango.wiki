@@ -1,6 +1,6 @@
 # Clean code guidelines:
 
-* standard naming patterns (for-loop); 
+* standard naming patterns (for-loop): `for(size_t i = 0, size = ...; i < size; ++i)`
 * Avoid: 
   - nested ifs, 
   - huge switches, 
