@@ -1,3 +1,30 @@
+# How to contribute
+
+- fork
+- clone fork
+- If you want to work on TANGO 9 LTS, switch to tango-9-lts branch: `git checkout tango-9-lts`
+- start a new branch for your contribution and switch to the new branch `git checkout -b my-contrib`
+- do changes
+- commit&push
+- create pull request
+
+# To update forked repo localy
+
+Before submitting a new pull request
+
+- git fetch upstream
+- git rebase upstream/master
+
+_OR_
+
+- git pull --rebase upstream master
+
+You can have a look at this page to get more details on how to fork and submit a Pull Request: https://gist.github.com/Chaser324/ce0505fbed06b947d962
+
+__PLEASE PROVIDE TEST CASES FOR YOUR CONTRIBUTION__
+
+Read next section for setting up Test Driven Development environment.
+
 # Set up development environment
 
 In this section we will guide you through setting up development environment as this is essential for major contributions. We use [CLion](http://www.jetbrains.com/clion) to develop cppTango therefore all the screenshots present it and obiously configuration steps may vary in case of other IDE.
@@ -39,7 +66,7 @@ Success output from `conf_devtest`:
 
 ![start_tango_conf_devtest](images/start_tango_messages1.png)
 
-Now you have fully functional Tango environment running in docker containers (`TANGO_HOST=172.17.0.3:10000`). To explore, for instance Tango DB, use [Jive](http://jive.readthedocs.io/en/latest/?badge=latest)
+Now you have fully functional Tango environment running in the docker containers (`TANGO_HOST=172.17.0.3:10000`). To explore, for instance Tango DB, use [Jive](http://jive.readthedocs.io/en/latest/?badge=latest)
 
 ## Running single test
 
