@@ -29,5 +29,11 @@ In the right panel do the following:
   4. Define variables' values, existing variables are described in this [guide](https://www.jetbrains.com/help/clion/2017.1/creating-and-editing-template-variables.html)
   5. Define scope (in our case any place in C/C++)
 
+Now open any C++ header/source file type _copy_ and press `Tab`, copy will be substituted with the template:
+
+![clion_live_templates_1](images/clion_live_template_1.png)
+
+CLion will ask to redefine variables' values if default are good just proceed pressing `Enter`.
+
 
 
