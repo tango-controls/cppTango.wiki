@@ -12,6 +12,8 @@ Next navigate to Editor/File and code templates:
 
 and make sure its similar to what you see on the picture above.
 
+To contribute a code style just change these settings and make a Pull Request. Here is a reference on how to use templates in IntelliJ products: [configuring code style](https://www.jetbrains.com/help/clion/2017.1/configuring-code-style.html)
+
 # Setting up Live template in CLion
 
 
