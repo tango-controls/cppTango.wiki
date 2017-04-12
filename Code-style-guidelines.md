@@ -12,9 +12,22 @@ Next navigate to Editor/File and code templates:
 
 and make sure its similar to what you see on the picture above.
 
-To contribute a code style just change these settings and make a Pull Request. Here is a reference on how to use templates in IntelliJ products: [configuring code style](https://www.jetbrains.com/help/clion/2017.1/configuring-code-style.html)
+To contribute a code style just change these settings and make a Pull Request. Here is a reference on how to use templates in CLion products: [configuring code style](https://www.jetbrains.com/help/clion/2017.1/configuring-code-style.html)
 
 # Setting up Live template in CLion
+
+One can define live templates to speed up coding in CLion (as well as any IntelliJ based product). Here is a small guide on how to add _Copyright_ live template:
+
+Bring up Settings dialog (`ctrl+alt+s`) and navigate to Editor/Live templates:
+
+![clion_live_templates](images/clion_live_template.png)
+
+In the right panel do the following:
+  1. Expand C/C++ and a new template (`alt+insert`)
+  2. Define _Abbreviation_ and _Description_, in our example above it is __copy__ and __copyright__
+  3. Define desired template following this [guide](https://www.jetbrains.com/help/clion/2017.1/creating-and-editing-live-templates.html)
+  4. Define variables' values, existing variables are described in this [guide](https://www.jetbrains.com/help/clion/2017.1/creating-and-editing-template-variables.html)
+  5. Define scope (in our case any place in C/C++)
 
 
 
