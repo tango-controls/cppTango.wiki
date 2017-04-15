@@ -1,3 +1,9 @@
+# General stuff
+
+  - prefer 4 space indentation
+  - prefer `snake_case` 
+  - use standard header for new files, see below
+
 # Using code styles provided in the repository
 
 If you are a happy user of [CLion](https://www.jetbrains.com/clion/) you can just open the existing project cloned from this repo. Settings must be applied automatically. To double check this go to Settings (File->Settings OR `ctrl+alt+s`) and navigate to Editor/Code Style:
