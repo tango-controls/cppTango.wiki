@@ -62,6 +62,19 @@ Typical output looks like this:
 
 __NOTE__ for the first time CLion will compile everything and the actual output will be much longer
 
+`conf_devtest` requires the following arguments:
+
+```
+DevTest/test
+test/debian8/10
+test/debian8/11
+test/debian8/12
+debian8_alias
+debian8_attr_alias
+test/fwd_debian8/10
+test2/debian8/20
+```
+
 Success output from `conf_devtest`:
 
 ![start_tango_conf_devtest](images/start_tango_messages1.png)
