@@ -12,7 +12,7 @@
 
 ## Prepare package
 
-1. `cpack`
+1. `$> cpack`
 
 The good output looks like this:
 
