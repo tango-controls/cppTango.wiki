@@ -34,7 +34,7 @@ $> mv Project-0.1.1-Linux.deb libtango_9.2.7_amd64.deb
 ## Upload to bintray: 
 
 ```
-$> curl -v -T libtango_9.2.7_amd64.deb -u<USER_NAME>:<BINTRAY_API_KEY> "https://api.bintray.com/content/tango-controls/debian/cppTango/9.2.7/pool/main/l/libtango_9.2.7_amd64.deb;deb_distribution=jessie;deb_component=development;deb_architecture=amd64;publish=1"
+$> curl -v -T libtango_9.2.7_amd64.deb -u<USER_NAME>:<BINTRAY_API_KEY> "https://api.bintray.com/content/tango-controls/debian/cppTango/9.2.7/pool/libtango_9.2.7_amd64.deb;deb_distribution=jessie;deb_component=development;deb_architecture=amd64;publish=1"
 ```
 
 **NOTE:** surround url with `"`
